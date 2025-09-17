@@ -23,6 +23,18 @@ dependencies {
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
+	// Spring Security
+	implementation 'org.springframework.boot:spring-boot-starter-security'
+	testImplementation 'org.springframework.security:spring-security-test'
+
+	// PostgreSQL
+	implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+	runtimeOnly 'org.postgresql:postgresql'
+
+	// Redis / Valkey (Spring Session + RedisTemplate 등)
+	implementation 'org.springframework.boot:spring-boot-starter-data-redis'
+	implementation 'org.springframework.session:spring-session-data-redis'
+
 	// Netty-Weblfux
 	implementation 'org.springframework.boot:spring-boot-starter-webflux'
 
@@ -33,8 +45,20 @@ dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-oauth2-client'
 	implementation 'org.springframework.boot:spring-boot-starter-security'
 
-	// env config
-	implementation 'io.github.cdimascio:dotenv-java:3.1.0'
+	// Spring Boot WebSocket + STOMP
+	implementation 'org.springframework.boot:spring-boot-starter-websocket'
+
+	/* Swagger UI */
+	implementation "org.springdoc:springdoc-openapi-starter-webmvc-ui:2.7.0"
+
+	// JWT
+	implementation 'io.jsonwebtoken:jjwt-api:0.11.5'
+	runtimeOnly 'io.jsonwebtoken:jjwt-impl:0.11.5'
+	runtimeOnly 'io.jsonwebtoken:jjwt-jackson:0.11.5'
+
+	// validation
+	implementation 'jakarta.validation:jakarta.validation-api:3.0.2'
+	implementation 'org.hibernate.validator:hibernate-validator:8.0.0.Final'
 
 }
 
