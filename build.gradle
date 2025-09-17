@@ -19,37 +19,32 @@ repositories {
 }
 
 dependencies {
-	implementation 'org.springframework.boot:spring-boot-starter'
+
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
-	// Spring Security
-	implementation 'org.springframework.boot:spring-boot-starter-security'
-	testImplementation 'org.springframework.security:spring-security-test'
-
 	// PostgreSQL
-	implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
-	runtimeOnly 'org.postgresql:postgresql'
+	//implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+	//runtimeOnly 'org.postgresql:postgresql'
 
 	// Redis / Valkey (Spring Session + RedisTemplate 등)
-	implementation 'org.springframework.boot:spring-boot-starter-data-redis'
-	implementation 'org.springframework.session:spring-session-data-redis'
+	//implementation 'org.springframework.boot:spring-boot-starter-data-redis'
+	//implementation 'org.springframework.session:spring-session-data-redis'
 
 	// Netty-Weblfux
 	implementation 'org.springframework.boot:spring-boot-starter-webflux'
 
 	// Spring AI
-	implementation 'org.springframework.experimental:spring-ai:0.1.0'
+	// implementation 'org.springframework.experimental:spring-ai:0.1.0'
 
-	// Kakao
-	implementation 'org.springframework.boot:spring-boot-starter-oauth2-client'
-	implementation 'org.springframework.boot:spring-boot-starter-security'
+    // Security (기본 인증 구현 예정 시에만 주석 해제)
+    implementation 'org.springframework.boot:spring-boot-starter-security'
 
 	// Spring Boot WebSocket + STOMP
-	implementation 'org.springframework.boot:spring-boot-starter-websocket'
+	//implementation 'org.springframework.boot:spring-boot-starter-websocket'
 
 	/* Swagger UI */
-	implementation "org.springdoc:springdoc-openapi-starter-webmvc-ui:2.7.0"
+	implementation "org.springdoc:springdoc-openapi-starter-webflux-ui:2.7.0"
 
 	// JWT
 	implementation 'io.jsonwebtoken:jjwt-api:0.11.5'
