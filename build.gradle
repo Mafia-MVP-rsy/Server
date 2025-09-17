@@ -25,6 +25,17 @@ dependencies {
 
 	// Netty-Weblfux
 	implementation 'org.springframework.boot:spring-boot-starter-webflux'
+
+	// Spring AI
+	implementation 'org.springframework.experimental:spring-ai:0.1.0'
+
+	// Kakao
+	implementation 'org.springframework.boot:spring-boot-starter-oauth2-client'
+	implementation 'org.springframework.boot:spring-boot-starter-security'
+
+	// env config
+	implementation 'io.github.cdimascio:dotenv-java:3.1.0'
+
 }
 
 tasks.named('test') {
